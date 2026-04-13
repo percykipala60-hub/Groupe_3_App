@@ -1,0 +1,45 @@
+name: drone_monitoring
+description: Application de monitoring
+version: 1.0.1+2
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.6.0
+  firebase_database: ^12.2.0
+  cloud_firestore: ^6.2.0
+  fl_chart: ^1.2.0
+  screenshot: ^3.0.0
+  path_provider: ^2.1.5
+  share_plus: ^12.0.1
+  http: ^1.6.0
+  google_fonts: ^8.0.2
+  flutter_libserialport: ^0.6.0
+  usb_serial: ^0.5.2
+  file_picker: ^11.0.2
+  universal_html: ^2.3.0
+  excel: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  windows:
+    generate: true
+    image_path: "assets/icon_zoom.png"
+  image_path: "assets/icon_zoom.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon_zoom.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "557901266326",
+    "firebase_url": "https://drone-monitoring-g3-default-rtdb.firebaseio.com",
+    "project_id": "drone-monitoring-g3",
+    "storage_bucket": "drone-monitoring-g3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557901266326:android:4b8b25a8c35b7e416731b7",
+        "android_client_info": {
+          "package_name": "com.example.drone_app_monitoring"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr0P6O3UM8C5pRrM8LrtYjZsanN1qGrEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
